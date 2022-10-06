@@ -83,10 +83,12 @@ dressing_table.tick();
 
 garage_outside_b1.tick();
 garage_outside_b2.tick();
-lights_outside_b1.tick();
-lights_outside_b2.tick();
+terrace.tick();
+balcony_b1.tick();
 house_outside.tick();
 attic.tick();
+trees.tick();
+balcony_b2.tick();
 
 }
 

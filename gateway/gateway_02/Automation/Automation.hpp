@@ -57,9 +57,10 @@ dressing_table.attachClick(clickCallback, DRESSING_TABLE_ID);
 
 garage_outside_b1.attachClick(clickCallback, GARAGE_OUTSIDE_1_ID);
 garage_outside_b2.attachClick(clickCallback, GARAGE_OUTSIDE_2_ID);
-lights_outside_b1.attachClick(clickCallback, LIGHTS_OUTSIDE_1_ID);
-lights_outside_b2.attachClick(clickCallback, LIGHTS_OUTSIDE_2_ID);
+terrace.attachClick(clickCallback, TERRACE_ID);
+balcony_b1.attachClick(clickCallback, BALCONY_1_ID);
 house_outside.attachClick(clickCallback, HOUSE_OUTSIDE_ID);
 attic.attachClick(clickCallback, ATTIC_ID);
-
+trees.attachClick(clickCallback, TREES_ID);
+balcony_b2.attachClick(clickCallback, BALCONY_2_ID);
 }
