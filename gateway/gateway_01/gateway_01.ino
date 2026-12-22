@@ -35,7 +35,7 @@ void setup() {
     uint8_t currentState = loadState(sensor.id);
 
     // Check whether EEPROM cell was used before
-    if (!(currentState == 0 || 1)) {
+    if (currentState != 0 && currentState != 1) {
       currentState = Relay::OFF;
       saveState(sensor.id, currentState);
     }
