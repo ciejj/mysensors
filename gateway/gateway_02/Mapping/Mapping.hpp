@@ -43,22 +43,22 @@ const uint8_t HOUSE_OUTSIDE_ID           = 70;
 const uint8_t ATTIC_ID                   = 71;
 const uint8_t TREES_ID                   = 72;              
 const uint8_t BALCONY_2_ID               = 73;
-const uint8_t H_CLOAK_ROOM               = 80;     
-const uint8_t H_VESTIBULE_ID             = 81;           
-const uint8_t H_LIVING_ROOM              = 82;      
-const uint8_t H_KITCHEN                  = 83;      
-const uint8_t H_BATHROOM_DOWN            = 84;
-const uint8_t H_ROOM_DOWN                = 85;
-const uint8_t H_ROOM_B                   = 86;
-const uint8_t H_ROOM_L                   = 87;
-const uint8_t H_ROOM_N                   = 88;
-const uint8_t H_BEDROOM                  = 89;
-const uint8_t H_OFFICE                   = 90;
-const uint8_t H_BATHROOM_UP              = 91;
-const uint8_t H_LAUNDRY                  = 92;
-const uint8_t HEATING_ID                 = 93;
-const uint8_t HEATING_PUMP_ID            = 94;
-const uint8_t WATER_PUMP_ID              = 95;
+const uint8_t H_CLOAK_ROOM               = 74;
+const uint8_t H_VESTIBULE_ID             = 75;
+const uint8_t H_LIVING_ROOM              = 76;
+const uint8_t H_KITCHEN                  = 77;
+const uint8_t H_BATHROOM_DOWN            = 78;
+const uint8_t H_ROOM_DOWN                = 79;
+const uint8_t H_ROOM_B                   = 80;
+const uint8_t H_ROOM_L                   = 81;
+const uint8_t H_ROOM_N                   = 82;
+const uint8_t H_BEDROOM                  = 83;
+const uint8_t H_OFFICE                   = 84;
+const uint8_t H_BATHROOM_UP              = 85;
+const uint8_t H_LAUNDRY                  = 86;
+const uint8_t HEATING_PUMP_ID            = 87;
+const uint8_t WATER_PUMP_ID              = 88;
+const uint8_t HEATING_ID                 = 89;
 
 typedef struct {
   const uint8_t id;
@@ -68,46 +68,47 @@ typedef struct {
 } SensorsStruct;
 
 SensorsStruct Sensors [] = {
-//  Child ID                      description       pin activelow
-{BOILER_ROOM_BATHTTUB_ID, "kotłownia wanna",          13, false},               
-{GARAGE_CEILING_ID,       "garaż sufit",              12, false},          
-{BOILER_ROOM_ID,          "kotłownia sufit",          11, false},          
-{GARAGE_CORRIDOR_ID,      "garaż korytaż",            10, false},         
-{BAR_ID,                  "barek",                     9, false},    
-{PANTRY_SMALL_ID,         "spiżarnia mała",            8, false},           
-{LIVING_ROOM_TABLE_ID,    "salon stół",                7, false},             
-{PANTRY_BIG_ID,           "spiżarnia duża",            6, false}, 
-{GARAGE_WALLS_ID,         "garaż ściany",              5, false},            
-{STAIRS_SCONES_ID,        "kinkiety schody",           4, false},    
-{BEDROOM_ID,              "sypialnia S1",              3, false},    
-{BEDROOM_BED_ID,          "sypialnia łóżko",           2, false},        
-{HALL_UP_1_ID,            "góra hol sufit S1",        14, false},    
-{HALL_UP_2_ID,            "góra hol sufit S2",        15, false},    
-{DRESSING_TABLE_ID,       "sypialania toaletka",      16, false}, 
-{GARAGE_OUTSIDE_1_ID,     "podbitka dół S1",          18, false},            
-{GARAGE_OUTSIDE_2_ID,     "podbitka dół S2",          19, false},  
-{TERRACE_ID,              "taras",                    20, false},        
-{BALCONY_1_ID,            "balkon S1",                21, false},        
-{HOUSE_OUTSIDE_ID,        "podbitka góra",            22, false},
-{ATTIC_ID,                "strych",                   23, false},
-{TREES_ID,                "drzewa",                   24, false},
-{BALCONY_2_ID,            "balkon S2",                25, false},
-{H_CLOAK_ROOM,            "podłogówka garderoba",     26, false},            
-{H_VESTIBULE_ID,          "podłogówka wiatrołap",     27, false},  
-{H_LIVING_ROOM,           "podłogówka salon",         28, false},        
-{H_KITCHEN,               "podłogówka kuchnia",       29, false},        
-{H_BATHROOM_DOWN,         "podłogówka łazienka dół",  30, false},
-{H_ROOM_DOWN,             "podłogókwa pokój dól",     31, false},
-{H_ROOM_B,                "podłogówka pokój B",       32, false},
-{H_ROOM_L,                "podłogówka pokój L",       33, false},
-{H_ROOM_N,                "podłogówka pokój N",       34, false},
-{H_BEDROOM,               "podłogówka sypialnia",     35, false},
-{H_OFFICE,                "podłogówka biuro",         36, false},
-{H_BATHROOM_UP,           "podłogówka łazienka góra", 37, false},
-{H_LAUNDRY,               "podłogówka pralnia",       38, false},
-{HEATING_ID,              "kocioł",                   39, false},
-{HEATING_PUMP_ID,         "pompa CO",                 40, false},
-{WATER_PUMP_ID,           "pompa CWU",                41, false}
+//  Child ID                      description             pin activelow
+{BOILER_ROOM_BATHTTUB_ID, "boiler_room-bathtub",          13, false},
+{GARAGE_CEILING_ID,       "garage_ceiling",               12, false},
+{BOILER_ROOM_ID,          "boiler_room",                  11, false},
+{GARAGE_CORRIDOR_ID,      "garage_corridor",              10, false},
+{BAR_ID,                  "bar",                           9, false},
+{PANTRY_SMALL_ID,         "pantry_small",                  8, false},
+{LIVING_ROOM_TABLE_ID,    "living_room-table",             7, false},
+{PANTRY_BIG_ID,           "pantry_bit",                    6, false},
+{GARAGE_WALLS_ID,         "garage_walls",                  5, false},
+{STAIRS_SCONES_ID,        "stairs-scones",                 4, false},
+{BEDROOM_ID,              "bedroom",                       3, false},
+{BEDROOM_BED_ID,          "bedroom-bed",                   2, false},
+{HALL_UP_1_ID,            "hall_up-1",                    14, false},
+{HALL_UP_2_ID,            "hall_up-2",                    15, false},
+{DRESSING_TABLE_ID,       "dressing_table",               16, false},
+{TO_BE_USED,              "not_used",                     17, false},
+{GARAGE_OUTSIDE_1_ID,     "garage-outside-1",             18, false},
+{GARAGE_OUTSIDE_2_ID,     "garage-outside-2",             19, false},
+{TERRACE_ID,              "terrace",                      20, false},
+{BALCONY_1_ID,            "balcony-1",                    21, false},
+{HOUSE_OUTSIDE_ID,        "house-outside",                22, false},
+{ATTIC_ID,                "attic",                        23, false},
+{TREES_ID,                "trees",                        24, false},
+{BALCONY_2_ID,            "balcony-2",                    25, false},
+{H_CLOAK_ROOM,            "heater_cloak_room",            26, false},
+{H_VESTIBULE_ID,          "heater_vestibule",             27, false},
+{H_LIVING_ROOM,           "heater_living_room",           28, false},
+{H_KITCHEN,               "heater_kitchen",               29, false},
+{H_BATHROOM_DOWN,         "heater_bathroom_down",         30, false},
+{H_ROOM_DOWN,             "heater_room_down",             31, false},
+{H_ROOM_B,                "heater_room_B",                32, false},
+{H_ROOM_L,                "heater_room_L",                33, false},
+{H_ROOM_N,                "heater_room_N",                34, false},
+{H_BEDROOM,               "heater_bedroom",               35, false},
+{H_OFFICE,                "heater_office",                36, false},
+{H_BATHROOM_UP,           "heater_bathroom_up",           37, false},
+{H_LAUNDRY,               "heater_laundry",               38, false},
+{HEATING_PUMP_ID,         "heating_pump",                 40, false},
+{WATER_PUMP_ID,           "water_pump",                   41, false},
+{HEATING_ID,              "boiler",                       39, false}
 };
 const uint8_t maxSensors = sizeof(Sensors) / sizeof(SensorsStruct);
 MyMessage msgs[maxSensors+1]; //door is extra case
