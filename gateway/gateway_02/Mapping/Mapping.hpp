@@ -100,15 +100,15 @@ SensorsStruct Sensors [] = {
 {H_BATHROOM_DOWN,         "heater_bathroom_down",         30, false},
 {H_ROOM_DOWN,             "heater_room_down",             31, false},
 {H_ROOM_B,                "heater_room_B",                32, false},
-{H_ROOM_L,                "heater_room_L",                33, false},
-{H_ROOM_N,                "heater_room_N",                34, false},
-{H_BEDROOM,               "heater_bedroom",               35, false},
-{H_OFFICE,                "heater_office",                36, false},
-{H_BATHROOM_UP,           "heater_bathroom_up",           37, false},
-{H_LAUNDRY,               "heater_laundry",               38, false},
-{HEATING_PUMP_ID,         "heating_pump",                 40, false},
-{WATER_PUMP_ID,           "water_pump",                   41, false},
-{HEATING_ID,              "boiler",                       39, false}
+{H_ROOM_L,                "heater_room_L",                35, false},
+{H_ROOM_N,                "heater_room_N",                36, false},
+{H_BEDROOM,               "heater_bedroom",               37, false},
+{H_OFFICE,                "heater_office",                38, false},
+{H_BATHROOM_UP,           "heater_bathroom_up",           39, false},
+{H_LAUNDRY,               "heater_laundry",               40, false},
+{HEATING_PUMP_ID,         "heating_pump",                 41, false},
+{WATER_PUMP_ID,           "water_pump",                   42, false},
+{HEATING_ID,              "boiler",                       43, false}
 };
 const uint8_t maxSensors = sizeof(Sensors) / sizeof(SensorsStruct);
 MyMessage msgs[maxSensors+1]; //door is extra case
